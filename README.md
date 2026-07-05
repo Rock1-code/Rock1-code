@@ -1,16 +1,82 @@
-## Hi there 👋
+# Hi, I'm Francis 👋 just call me Rocky
 
-<!--
-**Rock1-code/Rock1-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## ☕ Java Backend Developer | Spring Boot Developer | Computer Science Student
 
-Here are some ideas to get you started:
+I'm a Computer Science student at California State University, Los Angeles, passionate about building real-world software using Java, Spring Boot, MySQL, REST APIs, and modern web technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Featured Project
+
+# 🏆 FIFA World Cup 2026 Predictor
+
+A full-stack Spring Boot web application where users can:
+
+- ✅ Register and Login
+- 🌎 Predict the FIFA World Cup 2026 Champion
+- 🏆 View Live Leaderboards
+- 👤 Manage User Profiles
+- 📱 Responsive Mobile Design
+- 📧 Email Confirmation
+- ☁️ Live Railway Deployment
+
+### Technologies
+
+- Java
+- Spring Boot
+- MySQL
+- REST APIs
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap
+- Git
+- GitHub
+- Railway
+
+## 🌐 Live Demo
+
+https://worldcuppredictor26-production.up.railway.app
+
+---
+
+## 💻 Tech Stack
+
+☕ Java
+
+🌱 Spring Boot
+
+🗄️ MySQL
+
+⚡ REST APIs
+
+💻 JavaScript
+
+🎨 Bootstrap
+
+☁️ Railway
+
+🐙 Git & GitHub
+
+---
+
+## 📚 Currently Learning
+
+- Spring Security
+- Docker
+- AWS
+- Microservices
+
+---
+
+## 📫 Contact
+
+📧 Email
+
+fagyemang390@gmail.com
+
+🌎 Location
+
+Los Angeles, California
+
+🎓 California State University, Los Angeles
